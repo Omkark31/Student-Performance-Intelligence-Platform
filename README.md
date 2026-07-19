@@ -15,7 +15,7 @@ An end-to-end Machine Learning platform that predicts student performance, ident
 - Git
 - GitHub
 
-## Project Status
+## Project Working status
 
 
 🚧 Currently under development.
